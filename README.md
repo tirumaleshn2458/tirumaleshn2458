@@ -18,7 +18,7 @@ React Native · FastAPI · MongoDB · Redis · AWS · LLM pipelines
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/built-with-dark.svg">
-  <img alt="Languages and technologies: Python, JavaScript, TypeScript, React Native, React, Vite, Streamlit, Claude API, LangChain, OpenAI, FastAPI, Flask, Pydantic, MongoDB, PostgreSQL, Redis, Neo4j, AWS Lambda, EventBridge, S3, CloudFront, EC2, scikit-learn, pandas, PySpark, TensorFlow, Plotly, Docker, Playwright, Figma, GitHub, pytest, Jest" src="assets/readme/built-with-light.svg" width="100%">
+  <img alt="Languages and technologies used across my repositories: Python, JavaScript, TypeScript, HTML, React Native, React, Streamlit, FastAPI, Pydantic, OpenAI, MongoDB, Redis, AWS S3, Elastic Beanstalk, boto3, Jupyter, scikit-learn, pandas, PySpark, TensorFlow, Plotly, NLP, GitHub, pytest, Jest" src="assets/readme/built-with-light.svg" width="100%">
 </picture>
 
 <sub>Open to founding and forward-deployed engineer roles</sub>
@@ -35,18 +35,13 @@ I was the Founding Software Engineer at RivalArc, where I took a mobile social p
 
 ## <img src="assets/icons/rocket.svg" width="22" height="22" align="top"> Featured projects
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/featured-dark.svg">
-  <img alt="Three projects: RivalArc, a creator-competition app documented as an engineering case study; Sable, a private app that returns three tasks for a described moment; Voice Drop, a mobile app for voice clips at real places." src="assets/readme/featured-light.svg" width="100%">
-</picture>
-
-| Project | What it is | Read |
-|---|---|---|
-| **[RivalArc](https://github.com/tirumaleshn2458/rivalarc)** | An engineering case study: how the app was designed, built and run, with the architecture, decisions and incidents written up. Source code is not included. | Docs, CC BY 4.0 |
-| **[Sable](https://github.com/tirumaleshn2458/sable)** | A private web and mobile app. You describe a moment and get three small tasks. The safety check fails closed and every answer is validated before it is shown. | Code MIT, docs CC BY 4.0 |
-| **[Voice Drop](https://github.com/tirumaleshn2458/voice-drop)** | A mobile app for leaving short voice clips at real places. The server enforces the listening distance, and audio goes straight to object storage. | Code MIT, docs CC BY 4.0 |
-| **[DataTellsDS](https://github.com/tirumaleshn2458/DataTellsDS)** | A local-first, no-code data science desktop app (Streamlit and scikit-learn). 34 classifiers, 51 regressors, and your data never leaves your machine. | Open source |
-| **[PySpark Auto-Transform](https://github.com/tirumaleshn2458/Auto-transform-feature-in-PySpark-framework)** | An open-source PySpark contribution that automates feature preparation, with one-line imputation and encoding on Spark. | Open source |
+| Project | What it is |
+|---|---|
+| **[RivalArc](https://github.com/tirumaleshn2458/rivalarc)** | An engineering case study: how the app was designed, built and run, with the architecture, decisions and incidents written up. Source code is not included. |
+| **[Sable](https://github.com/tirumaleshn2458/sable)** | A private web and mobile app. You describe a moment and get three small tasks. The safety check fails closed and every answer is validated before it is shown. |
+| **[Voice Drop](https://github.com/tirumaleshn2458/voice-drop)** | A mobile app for leaving short voice clips at real places. The server enforces the listening distance, and audio goes straight to object storage. |
+| **[DataTellsDS](https://github.com/tirumaleshn2458/DataTellsDS)** | A local-first, no-code data science desktop app (Streamlit and scikit-learn). 34 classifiers, 51 regressors, and your data never leaves your machine. |
+| **[PySpark Auto-Transform](https://github.com/tirumaleshn2458/Auto-transform-feature-in-PySpark-framework)** | An open-source PySpark contribution that automates feature preparation, with one-line imputation and encoding on Spark. |
 
 ## <img src="assets/icons/briefcase.svg" width="22" height="22" align="top"> Work I've shipped
 
