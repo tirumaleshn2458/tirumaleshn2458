@@ -48,6 +48,16 @@ I was the Founding Software Engineer at RivalArc, where I took a mobile social p
 | **[DataTellsDS](https://github.com/tirumaleshn2458/DataTellsDS)** | A local-first, no-code data science desktop app (Streamlit and scikit-learn). 34 classifiers, 51 regressors, and your data never leaves your machine. | Open source |
 | **[PySpark Auto-Transform](https://github.com/tirumaleshn2458/Auto-transform-feature-in-PySpark-framework)** | An open-source PySpark contribution that automates feature preparation, with one-line imputation and encoding on Spark. | Open source |
 
+### More I've built
+
+| Project | What it is | Status |
+|---|---|---|
+| **LocalNexus** | A React Native chat app that runs a language model on the phone itself and lets you attach documents, so nothing is sent to a server. | Built, not published |
+| **Lisa** | A local voice assistant. A FastAPI controller routes speech to a local model, web search and a browser tool, and speaks the answer back. | In progress |
+| **Iron Rail** | A browser fighting game set on top of a moving train, with four buttons: punch, kick, block and dodge. | In progress |
+| **Danstar** | An early app idea for one-on-one dance contests, with a backend and planning docs. It came before RivalArc. | Early version |
+| **Client website** | A Next.js business website built for a client company. | In progress |
+
 ## <img src="assets/icons/briefcase.svg" width="22" height="22" align="top"> Work I've shipped
 
 | Where | What I built |
