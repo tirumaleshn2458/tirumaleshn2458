@@ -50,6 +50,9 @@ I care less about the title and more about shipping things that hold up under re
 
 ## Featured work
 
+- **[RivalArc](https://github.com/tirumaleshn2458/rivalarc)** - an engineering case study of a creator-competition mobile app: how it was designed, built and run, with the architecture, the decisions and the incidents written up. Source code is not included.
+- **[Sable](https://github.com/tirumaleshn2458/sable)** - a private app where you describe a moment and get three small tasks back. A safety check runs first and fails closed, and the model's answer is validated before it is shown. React, React Native, FastAPI, MongoDB. MIT licensed, with design docs.
+- **[Voice Drop](https://github.com/tirumaleshn2458/voice-drop)** - a mobile app for leaving short voice clips at real places and hearing the ones left nearby. The server enforces the distance, and audio goes straight to object storage. React Native, FastAPI, MongoDB, Redis, S3. MIT licensed, with design docs.
 - **[DataTellsDS](https://github.com/tirumaleshn2458/DataTellsDS)** - a local-first, no-code data science desktop app (Streamlit + scikit-learn). 34 classifiers, 51 regressors, and your data never leaves your machine.
 - **PySpark Auto-Transform** - an open-source PySpark contribution that automates feature preparation, with one-line imputation and encoding on Spark.
 - **[Portfolio](https://tirumaleshn2458.github.io)** - the full picture of what I've built and shipped.
