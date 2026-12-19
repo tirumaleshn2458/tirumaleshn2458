@@ -18,7 +18,7 @@ React Native · FastAPI · MongoDB · Redis · AWS · LLM pipelines
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/built-with-dark.svg">
-  <img alt="Languages and technologies used across my repositories: Python, JavaScript, TypeScript, HTML, React Native, React, Streamlit, FastAPI, Pydantic, OpenAI, MongoDB, Redis, AWS S3, Elastic Beanstalk, boto3, Jupyter, scikit-learn, pandas, PySpark, TensorFlow, Plotly, NLP, GitHub, pytest, Jest" src="assets/readme/built-with-light.svg" width="100%">
+  <img alt="Languages and technologies used in RivalArc, Sable, Voice Drop and my other repositories: Python, JavaScript, TypeScript, HTML, CSS, Kotlin, Swift, Objective-C, React Native, React Navigation, TanStack Query, Zustand, Reanimated, Skia, Lottie, Hermes, SQLite, OneSignal, Google Maps, React, Vite, React Router, Streamlit, FastAPI, Pydantic, Uvicorn, Gunicorn, JWT, Motor, PyMongo, boto3, OpenAI, Claude API, OpenCV, NudeNet, NLP, MongoDB, Redis, SQLite, Lambda, EventBridge, S3, CloudFront, Secrets Manager, Elastic Beanstalk, Instagram Graph API, Google Sign-In, Sign in with Apple, Docker, nginx, Cloudflare, Railway, Vercel, ngrok, GitHub, Jupyter, scikit-learn, pandas, PySpark, TensorFlow, Plotly, pytest, Jest, Vitest, Playwright, Testing Library, Ruff, mypy, ESLint." src="assets/readme/built-with-light.svg" width="100%">
 </picture>
 
 <sub>Open to founding and forward-deployed engineer roles</sub>
